@@ -14,7 +14,6 @@ I enjoy capturing candid moments and nature landscapes. Check out my work on [In
 
 ## 📫 How to Reach Me
 - 📧 Email: **rudradnp@gmail.com**
-- 💼 LinkedIn: [rudra-narayan-panda](https://www.linkedin.com/in/rudra-narayan-panda-62a770303/)
 ---
 
 ## ❤️ Let's Collaborate!
